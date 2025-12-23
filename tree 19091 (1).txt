@@ -1,0 +1,1377 @@
+﻿[
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'בראשית',
+        chunk: 1,
+        index: 0,
+        nameComonA3: [
+          { nameComonA3: 'ליל שב"ק תשי"ד', chunk: 1, index: 0 },
+          { nameComonA3: 'תשי"ד', chunk: 1, index: 1 },
+          { nameComonA3: 'תשט"ו', chunk: 1, index: 2 },
+          { nameComonA3: 'תשט"ז', chunk: 1, index: 3 },
+          { nameComonA3: 'תשי"ז', chunk: 1, index: 4 },
+          { nameComonA3: 'תשי"ח', chunk: 1, index: 5 },
+          { nameComonA3: 'תשי"ט', chunk: 1, index: 6 },
+          { nameComonA3: 'תשכ"ב', chunk: 1, index: 7 },
+          { nameComonA3: 'תשכ"ד', chunk: 1, index: 8 },
+          { nameComonA3: 'תשכ"ז', chunk: 1, index: 9 },
+          { nameComonA3: 'תשכ"ח', chunk: 1, index: 10 }
+        ]
+      },
+      {
+        nameComonA2: 'נח',
+        chunk: 1,
+        index: 11,
+        nameComonA3: [
+          { nameComonA3: 'ליל שב"ק תשי"ד', chunk: 1, index: 11 },
+          { nameComonA3: 'תשי"ד', chunk: 1, index: 12 },
+          { nameComonA3: 'תשט"ו', chunk: 1, index: 13 },
+          { nameComonA3: 'תשט"ז', chunk: 1, index: 14 },
+          { nameComonA3: 'תש"כ', chunk: 1, index: 15 },
+          { nameComonA3: 'תשכ"א', chunk: 1, index: 16 },
+          { nameComonA3: 'תשכ"ב', chunk: 1, index: 17 },
+          { nameComonA3: 'תשכ"ג', chunk: 1, index: 18 },
+          { nameComonA3: 'תשכ"ה', chunk: 1, index: 19 },
+          { nameComonA3: 'תשכ"ז', chunk: 1, index: 20 },
+          { nameComonA3: 'תשכ"ח', chunk: 1, index: 21 }
+        ]
+      },
+      {
+        nameComonA2: 'לך לך',
+        chunk: 1,
+        index: 22,
+        nameComonA3: [
+          { nameComonA3: 'ליל שב"ק תשי"ד', chunk: 1, index: 22 },
+          { nameComonA3: 'תשי"ד', chunk: 1, index: 23 },
+          { nameComonA3: 'תשט"ז', chunk: 1, index: 24 },
+          { nameComonA3: 'תשי"ז', chunk: 1, index: 25 },
+          { nameComonA3: 'תשי"ח', chunk: 1, index: 26 },
+          { nameComonA3: 'תשי"ט', chunk: 1, index: 27 },
+          { nameComonA3: 'תש"כ', chunk: 1, index: 28 },
+          { nameComonA3: 'תשכ"א', chunk: 1, index: 29 },
+          { nameComonA3: 'תשכ"ג', chunk: 1, index: 30 },
+          { nameComonA3: 'פתיחה חורף תשכ"ד', chunk: 1, index: 31 },
+          { nameComonA3: 'תשכ"ה', chunk: 1, index: 32 },
+          { nameComonA3: 'תשכ"ד', chunk: 1, index: 33 },
+          { nameComonA3: 'תשכ"ז', chunk: 1, index: 34 },
+          { nameComonA3: 'פתיחה חורף תשכ"ז', chunk: 1, index: 35 },
+          { nameComonA3: 'תשכ"ח', chunk: 1, index: 36 },
+          { nameComonA3: 'פתיחה חורף תשכ"ח', chunk: 1, index: 37 },
+          { nameComonA3: 'חנוכת הבית תשכ"ח', chunk: 1, index: 38 }
+        ]
+      },
+      {
+        nameComonA2: 'וירא',
+        chunk: 1,
+        index: 39,
+        nameComonA3: [
+          { nameComonA3: 'עש"ק תשי"ד', chunk: 1, index: 39 },
+          { nameComonA3: 'ליל שב"ק תשי"ד', chunk: 1, index: 40 },
+          { nameComonA3: 'תשי"ז', chunk: 1, index: 41 },
+          { nameComonA3: 'מוצש"ק תשי"ז', chunk: 1, index: 42 },
+          { nameComonA3: 'תשי"ח', chunk: 1, index: 43 },
+          { nameComonA3: 'תשי"ט', chunk: 1, index: 44 },
+          { nameComonA3: 'תש"כ', chunk: 1, index: 45 },
+          { nameComonA3: 'תשכ"ד', chunk: 2, index: 0 },
+          { nameComonA3: 'תשכ"ה', chunk: 2, index: 1 },
+          { nameComonA3: 'תשכ"ז', chunk: 2, index: 2 }
+        ]
+      },
+      {
+        nameComonA2: 'חיי שרה',
+        chunk: 2,
+        index: 3,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 2, index: 3 },
+          { nameComonA3: 'תשי"ח', chunk: 2, index: 4 },
+          { nameComonA3: 'תשי"ט', chunk: 2, index: 5 },
+          { nameComonA3: 'תש"כ', chunk: 2, index: 6 },
+          { nameComonA3: 'תשכ"א', chunk: 2, index: 7 },
+          { nameComonA3: 'תשכ"ב', chunk: 2, index: 8 },
+          { nameComonA3: 'תשכ"ד', chunk: 2, index: 9 },
+          { nameComonA3: 'תשכ"ה', chunk: 2, index: 10 },
+          { nameComonA3: 'תשכ"ו', chunk: 2, index: 11 },
+          { nameComonA3: 'פתיחה לתלמידים תשכ"ו', chunk: 2, index: 12 },
+          { nameComonA3: 'תשכ"ז', chunk: 2, index: 13 },
+          { nameComonA3: 'תשכ"ח', chunk: 2, index: 14 },
+          { nameComonA3: 'פתיחה לתלמידים תשכ"ח', chunk: 2, index: 15 }
+        ]
+      },
+      {
+        nameComonA2: 'תולדות',
+        chunk: 2,
+        index: 16,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 2, index: 16 },
+          { nameComonA3: 'תשי"ח', chunk: 2, index: 17 },
+          { nameComonA3: 'תשי"ט', chunk: 2, index: 18 },
+          { nameComonA3: 'תש"כ', chunk: 2, index: 19 },
+          { nameComonA3: 'מוצש"ק תשכ"א', chunk: 2, index: 20 },
+          { nameComonA3: 'תשכ"ב', chunk: 2, index: 21 },
+          { nameComonA3: 'תשכ"ג', chunk: 2, index: 22 },
+          { nameComonA3: 'תשכ"ד', chunk: 2, index: 23 },
+          { nameComonA3: 'דינער תשכ"ו', chunk: 2, index: 24 },
+          { nameComonA3: 'תשכ"ז', chunk: 2, index: 25 },
+          { nameComonA3: 'דינער תשכ"ז', chunk: 2, index: 26 },
+          { nameComonA3: 'תשכ"ח', chunk: 2, index: 27 },
+          { nameComonA3: 'דינער תשכ"ח', chunk: 2, index: 28 }
+        ]
+      },
+      {
+        nameComonA2: 'ויצא',
+        chunk: 2,
+        index: 29,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 2, index: 29 },
+          { nameComonA3: 'תשי"ט', chunk: 2, index: 30 }
+        ]
+      },
+      {
+        nameComonA2: 'וישלח',
+        chunk: 2,
+        index: 31,
+        nameComonA3: [ { nameComonA3: 'תשכ"ד', chunk: 2, index: 31 } ]
+      },
+      {
+        nameComonA2: 'כ"א כסליו',
+        chunk: 2,
+        index: 32,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 2, index: 32 },
+          { nameComonA3: 'תשט"ו', chunk: 2, index: 33 },
+          { nameComonA3: 'תשי"ט', chunk: 2, index: 34 },
+          { nameComonA3: 'תש"כ', chunk: 2, index: 35 },
+          { nameComonA3: 'תשכ"א', chunk: 2, index: 36 },
+          { nameComonA3: 'תשכ"ב', chunk: 2, index: 37 },
+          { nameComonA3: 'תשכ"ג', chunk: 3, index: 0 },
+          { nameComonA3: 'תשכ"ה', chunk: 3, index: 1 },
+          { nameComonA3: 'תשכ"ו', chunk: 3, index: 2 },
+          { nameComonA3: 'תשכ"ז', chunk: 3, index: 3 },
+          { nameComonA3: 'תשכ"ח', chunk: 3, index: 4 }
+        ]
+      },
+      {
+        nameComonA2: 'וישב',
+        chunk: 3,
+        index: 5,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ז', chunk: 3, index: 5 },
+          { nameComonA3: 'תשכ"ד', chunk: 3, index: 6 }
+        ]
+      },
+      {
+        nameComonA2: 'לילי חנוכה',
+        chunk: 3,
+        index: 7,
+        nameComonA3: [
+          { nameComonA3: 'ליל ב דחנוכה תשי"ט', chunk: 3, index: 7 },
+          { nameComonA3: 'ליל ג דחנוכה תשי"ט', chunk: 3, index: 8 },
+          { nameComonA3: 'ליל ד דחנוכה תשי"ט', chunk: 3, index: 9 },
+          { nameComonA3: 'ליל ה דחנוכה תשי"ט', chunk: 3, index: 10 },
+          { nameComonA3: 'ליל ג דחנוכה תש"כ', chunk: 3, index: 11 },
+          { nameComonA3: 'ליל ד דחנוכה תש"כ', chunk: 3, index: 12 },
+          { nameComonA3: 'ליל ה דחנוכה תש"כ', chunk: 3, index: 13 },
+          { nameComonA3: 'ליל ו דחנוכה תש"כ', chunk: 3, index: 14 },
+          { nameComonA3: 'ליל ז דחנוכה תש"כ', chunk: 3, index: 15 }
+        ]
+      },
+      {
+        nameComonA2: 'מקץ',
+        chunk: 3,
+        index: 16,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 3, index: 16 },
+          { nameComonA3: 'תשט"ז', chunk: 3, index: 17 },
+          { nameComonA3: 'תשי"ז', chunk: 3, index: 18 },
+          { nameComonA3: 'תשכ"ד', chunk: 3, index: 19 }
+        ]
+      },
+      {
+        nameComonA2: 'ויגש',
+        chunk: 3,
+        index: 20,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 3, index: 20 },
+          { nameComonA3: 'תשט"ז', chunk: 3, index: 21 },
+          { nameComonA3: 'תשי"ט', chunk: 3, index: 22 },
+          { nameComonA3: 'תשכ"ד', chunk: 3, index: 23 },
+          { nameComonA3: 'תשכ"ה', chunk: 3, index: 24 }
+        ]
+      },
+      {
+        nameComonA2: 'ויחי',
+        chunk: 3,
+        index: 25,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג ליל ש"ק', chunk: 3, index: 25 },
+          { nameComonA3: 'תשי"ג ס"ג', chunk: 3, index: 26 },
+          { nameComonA3: 'תשי"ד', chunk: 3, index: 27 },
+          { nameComonA3: 'תשט"ו', chunk: 3, index: 28 },
+          { nameComonA3: 'תשט"ז', chunk: 3, index: 29 },
+          { nameComonA3: 'תשי"ז', chunk: 3, index: 30 },
+          {
+            nameComonA3: 'תשי"ז - דינער הגדול מוצש"ק ויחי',
+            chunk: 3,
+            index: 31
+          },
+          { nameComonA3: 'תשי"ח', chunk: 3, index: 32 },
+          { nameComonA3: 'תשי"ט', chunk: 3, index: 33 },
+          { nameComonA3: 'תש"כ', chunk: 3, index: 34 },
+          { nameComonA3: 'תשכ"א', chunk: 3, index: 35 },
+          { nameComonA3: 'תשכ"ב', chunk: 3, index: 36 },
+          { nameComonA3: 'תשכ"ג', chunk: 3, index: 37 },
+          { nameComonA3: 'תשכ"ד', chunk: 3, index: 38 },
+          { nameComonA3: 'תשכ"ה', chunk: 3, index: 39 },
+          {
+            nameComonA3: 'תשכ"ה - דינער הגדול א ויחי',
+            chunk: 3,
+            index: 40
+          },
+          { nameComonA3: 'תשכ"ו', chunk: 3, index: 41 },
+          { nameComonA3: 'תשכ"ז', chunk: 3, index: 42 },
+          {
+            nameComonA3: 'תשכ"ז - דינער בארא פארק א ויחי',
+            chunk: 3,
+            index: 43
+          },
+          { nameComonA3: 'תשכ"ח', chunk: 3, index: 44 }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'בראשית'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'שמות',
+        chunk: 4,
+        index: 0,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 4, index: 0 },
+          { nameComonA3: 'תשי"ד', chunk: 4, index: 1 },
+          { nameComonA3: 'תשט"ו', chunk: 4, index: 2 },
+          { nameComonA3: 'תשט"ז', chunk: 4, index: 3 },
+          { nameComonA3: 'תשי"ז', chunk: 4, index: 4 },
+          { nameComonA3: 'תשי"ח', chunk: 4, index: 5 },
+          { nameComonA3: 'תשי"ט', chunk: 4, index: 6 },
+          { nameComonA3: 'תש"כ', chunk: 4, index: 7 },
+          { nameComonA3: 'תשכ"א', chunk: 4, index: 8 },
+          {
+            nameComonA3: 'תשכ"א - דינער בארא פארק א שמות',
+            chunk: 4,
+            index: 9
+          },
+          { nameComonA3: 'תשכ"ב', chunk: 4, index: 10 },
+          {
+            nameComonA3: 'תשכ"ב - מ"מ בארא פארק מוצשק שמות',
+            chunk: 4,
+            index: 11
+          },
+          { nameComonA3: 'תשכ"ג', chunk: 4, index: 12 },
+          { nameComonA3: 'תשכ"ד', chunk: 4, index: 13 },
+          { nameComonA3: 'תשכ"ה', chunk: 4, index: 14 },
+          { nameComonA3: 'תשכ"ז', chunk: 4, index: 15 },
+          { nameComonA3: 'תשכ"ח', chunk: 4, index: 16 },
+          { nameComonA3: 'תשכ"ח - מוצש"ק שמות', chunk: 4, index: 17 }
+        ]
+      },
+      {
+        nameComonA2: 'וארא',
+        chunk: 4,
+        index: 18,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 4, index: 18 },
+          { nameComonA3: 'תשי"ד', chunk: 4, index: 19 },
+          { nameComonA3: 'תשט"ו', chunk: 4, index: 20 },
+          { nameComonA3: 'תשט"ז', chunk: 4, index: 21 },
+          { nameComonA3: 'תשי"ז', chunk: 4, index: 22 },
+          { nameComonA3: 'תשי"ט', chunk: 4, index: 23 },
+          { nameComonA3: 'תש"כ', chunk: 4, index: 24 },
+          { nameComonA3: 'תשכ"א', chunk: 4, index: 25 },
+          {
+            nameComonA3: 'תשכ"א - דינער שומרי החומות',
+            chunk: 4,
+            index: 26
+          },
+          { nameComonA3: 'תשכ"ג', chunk: 4, index: 27 },
+          { nameComonA3: 'תשכ"ד', chunk: 4, index: 28 },
+          { nameComonA3: 'תשכ"ד - דינער הגדול', chunk: 4, index: 29 },
+          { nameComonA3: 'תשכ"ה', chunk: 4, index: 30 },
+          { nameComonA3: 'תשכ"ו', chunk: 5, index: 0 },
+          { nameComonA3: 'תשכ"ז', chunk: 5, index: 1 },
+          { nameComonA3: 'תשכ"ח', chunk: 5, index: 2 },
+          { nameComonA3: 'ה וארא תשכ"ח', chunk: 5, index: 3 }
+        ]
+      },
+      {
+        nameComonA2: 'בא',
+        chunk: 5,
+        index: 4,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 5, index: 4 },
+          { nameComonA3: 'תשי"ד', chunk: 5, index: 5 },
+          { nameComonA3: 'תשט"ו', chunk: 5, index: 6 },
+          { nameComonA3: 'תשט"ז', chunk: 5, index: 7 },
+          { nameComonA3: 'תשי"ז', chunk: 5, index: 8 },
+          { nameComonA3: 'תשי"ח - מיאמי', chunk: 5, index: 9 },
+          { nameComonA3: 'תשי"ט', chunk: 5, index: 10 },
+          { nameComonA3: 'תשי"ט - התאחה"ר', chunk: 5, index: 11 },
+          { nameComonA3: 'תשכ"ה', chunk: 5, index: 12 },
+          { nameComonA3: 'תשכ"ו', chunk: 5, index: 13 },
+          { nameComonA3: 'תשכ"ז', chunk: 5, index: 14 },
+          { nameComonA3: 'ליל ש"ק תשכ"ח', chunk: 5, index: 15 },
+          { nameComonA3: 'תשכ"ח', chunk: 5, index: 16 }
+        ]
+      },
+      {
+        nameComonA2: 'בשלח',
+        chunk: 5,
+        index: 17,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 5, index: 17 },
+          { nameComonA3: 'תשי"ד', chunk: 5, index: 18 },
+          { nameComonA3: 'תשט"ו', chunk: 5, index: 19 },
+          { nameComonA3: 'תשט"ז', chunk: 5, index: 20 },
+          { nameComonA3: 'תשי"ז', chunk: 5, index: 21 },
+          { nameComonA3: 'תשי"ח', chunk: 5, index: 22 },
+          { nameComonA3: 'תשי"ט', chunk: 5, index: 23 },
+          {
+            nameComonA3: 'תשי"ט - מ"מ בארא פארק מוצש"ק בשלח',
+            chunk: 5,
+            index: 24
+          },
+          { nameComonA3: 'תשכ"א', chunk: 5, index: 25 },
+          { nameComonA3: 'תשכ"ב', chunk: 5, index: 26 },
+          { nameComonA3: 'תשכ"ו', chunk: 5, index: 27 },
+          { nameComonA3: 'תשכ"ז', chunk: 5, index: 28 },
+          { nameComonA3: 'ליל ש"ק תשכ"ח', chunk: 5, index: 29 },
+          { nameComonA3: 'תשכ"ח', chunk: 5, index: 30 }
+        ]
+      },
+      {
+        nameComonA2: 'יתרו',
+        chunk: 5,
+        index: 31,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 5, index: 31 },
+          { nameComonA3: 'תשי"ד', chunk: 5, index: 32 },
+          { nameComonA3: 'תשט"ו', chunk: 5, index: 33 },
+          { nameComonA3: 'תשט"ז', chunk: 5, index: 34 },
+          { nameComonA3: 'תשי"ז', chunk: 5, index: 35 },
+          { nameComonA3: 'תשי"ח', chunk: 5, index: 36 },
+          { nameComonA3: 'תשי"ט ליל ש"ק', chunk: 5, index: 37 },
+          { nameComonA3: 'תשי"ח - דינער הגדול', chunk: 5, index: 38 },
+          { nameComonA3: 'תשי"ט', chunk: 6, index: 0 },
+          { nameComonA3: 'תשכ"ב', chunk: 6, index: 1 },
+          { nameComonA3: 'תשכ"ח', chunk: 6, index: 2 }
+        ]
+      },
+      {
+        nameComonA2: 'ו טבת',
+        chunk: 6,
+        index: 3,
+        nameComonA3: [
+          {
+            nameComonA3: 'סיום משניות ו טבת תשט"ז',
+            chunk: 6,
+            index: 3
+          }
+        ]
+      },
+      {
+        nameComonA2: 'כ"ט שבט',
+        chunk: 6,
+        index: 4,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 6, index: 4 },
+          { nameComonA3: 'תשט"ו', chunk: 6, index: 5 },
+          { nameComonA3: 'תשי"ז', chunk: 6, index: 6 },
+          { nameComonA3: 'תשי"ח', chunk: 6, index: 7 },
+          { nameComonA3: 'תש"כ', chunk: 6, index: 8 },
+          { nameComonA3: 'תשכ"ה', chunk: 6, index: 9 },
+          { nameComonA3: 'תשכ"ו', chunk: 6, index: 10 },
+          { nameComonA3: 'תשכ"ז', chunk: 6, index: 11 }
+        ]
+      },
+      {
+        nameComonA2: 'משפטים',
+        chunk: 6,
+        index: 12,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 6, index: 12 },
+          { nameComonA3: 'תשי"ז', chunk: 6, index: 13 },
+          { nameComonA3: 'תשי"ט', chunk: 6, index: 14 }
+        ]
+      },
+      {
+        nameComonA2: 'שקלים',
+        chunk: 6,
+        index: 15,
+        nameComonA3: [
+          { nameComonA3: 'משפטים שקלים תשי"ג', chunk: 6, index: 15 },
+          { nameComonA3: 'שקלים תשי"ד', chunk: 6, index: 16 },
+          { nameComonA3: 'משפטים שקלים תשט"ו', chunk: 6, index: 17 },
+          { nameComonA3: 'משפטים שקלים תשט"ז', chunk: 6, index: 18 },
+          { nameComonA3: 'פקודי שקלים תשי"ז', chunk: 6, index: 19 },
+          { nameComonA3: 'משפטים שקלים תשי"ח', chunk: 6, index: 20 },
+          { nameComonA3: 'שקלים תשי"ט', chunk: 6, index: 21 },
+          { nameComonA3: 'משפטים שקלים תש"כ', chunk: 6, index: 22 },
+          { nameComonA3: 'ויקהל שקלים תשכ"ב', chunk: 6, index: 23 },
+          { nameComonA3: 'משפטים שקלים תשכ"ג', chunk: 6, index: 24 },
+          { nameComonA3: 'פקודי שקלים תשכ"ז', chunk: 6, index: 25 }
+        ]
+      },
+      {
+        nameComonA2: 'תרומה',
+        chunk: 6,
+        index: 26,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד לש"ק', chunk: 6, index: 26 },
+          { nameComonA3: 'תשט"ו', chunk: 6, index: 27 },
+          { nameComonA3: 'תשט"ז', chunk: 6, index: 28 },
+          { nameComonA3: 'תשי"ז', chunk: 6, index: 29 },
+          { nameComonA3: 'תשי"ח', chunk: 6, index: 30 },
+          { nameComonA3: 'תשי"ט', chunk: 6, index: 31 },
+          { nameComonA3: 'תש"כ', chunk: 6, index: 32 },
+          { nameComonA3: 'תשכ"א', chunk: 6, index: 33 },
+          { nameComonA3: 'תשכ"ז', chunk: 6, index: 34 }
+        ]
+      },
+      {
+        nameComonA2: 'תצוה',
+        chunk: 6,
+        index: 35,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד לש"ק', chunk: 6, index: 35 },
+          { nameComonA3: 'תשי"ד', chunk: 6, index: 36 },
+          { nameComonA3: 'תשי"ט', chunk: 6, index: 37 },
+          { nameComonA3: 'תשכ"ז', chunk: 6, index: 38 },
+          { nameComonA3: 'תשכ"ג - התאחה"ר', chunk: 6, index: 39 }
+        ]
+      },
+      {
+        nameComonA2: 'זכור',
+        chunk: 6,
+        index: 40,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 6, index: 40 },
+          { nameComonA3: 'תשי"ד', chunk: 6, index: 41 },
+          { nameComonA3: 'תשט"ו', chunk: 6, index: 42 },
+          { nameComonA3: 'תשי"ז', chunk: 6, index: 43 },
+          { nameComonA3: 'תשי"ח', chunk: 6, index: 44 },
+          { nameComonA3: 'תשי"ט לה"ק', chunk: 6, index: 45 },
+          { nameComonA3: 'תש"כ', chunk: 6, index: 46 },
+          { nameComonA3: 'תשכ"א', chunk: 6, index: 47 },
+          { nameComonA3: 'תשכ"ב', chunk: 6, index: 48 },
+          { nameComonA3: 'תשכ"ה', chunk: 6, index: 49 },
+          { nameComonA3: 'תשכ"ז', chunk: 7, index: 0 }
+        ]
+      },
+      {
+        nameComonA2: 'כי תשא',
+        chunk: 7,
+        index: 1,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 7, index: 1 },
+          { nameComonA3: 'תשי"ז', chunk: 7, index: 2 },
+          { nameComonA3: 'תשי"ט', chunk: 7, index: 3 },
+          { nameComonA3: 'תשכ"א', chunk: 7, index: 4 },
+          { nameComonA3: 'תשכ"ז', chunk: 7, index: 5 },
+          {
+            nameComonA3: 'תשי"ט - התאחה"ר א ויקהל - דרוש לפרשת תשא',
+            chunk: 7,
+            index: 6
+          }
+        ]
+      },
+      {
+        nameComonA2: 'ויקהל',
+        chunk: 7,
+        index: 7,
+        nameComonA3: [
+          { nameComonA3: 'תש"כ - התאחה"ר א ויקהל', chunk: 7, index: 7 },
+          {
+            nameComonA3: 'תשכ"ו - התאחה"ר א ויקהל',
+            chunk: 7,
+            index: 8
+          },
+          { nameComonA3: 'תשכ"ז', chunk: 7, index: 9 }
+        ]
+      },
+      {
+        nameComonA2: 'החודש',
+        chunk: 7,
+        index: 10,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 7, index: 10 },
+          { nameComonA3: 'תשי"ד', chunk: 7, index: 11 },
+          { nameComonA3: 'תשט"ו', chunk: 7, index: 12 },
+          { nameComonA3: 'תשט"ז', chunk: 7, index: 13 },
+          { nameComonA3: 'תשי"ז', chunk: 7, index: 14 },
+          { nameComonA3: 'תשי"ח', chunk: 7, index: 15 },
+          { nameComonA3: 'תשי"ט', chunk: 7, index: 16 },
+          { nameComonA3: 'תש"כ', chunk: 7, index: 17 },
+          { nameComonA3: 'תשכ"א', chunk: 7, index: 18 },
+          { nameComonA3: 'תשכ"ב', chunk: 7, index: 19 },
+          { nameComonA3: 'תשכ"ג', chunk: 7, index: 20 },
+          { nameComonA3: 'תשכ"ה', chunk: 7, index: 21 },
+          { nameComonA3: 'תשכ"ו', chunk: 7, index: 22 },
+          { nameComonA3: 'תשכ"ז', chunk: 7, index: 23 }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'שמות'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'ויקרא',
+        chunk: 7,
+        index: 24,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 7, index: 24 },
+          {
+            nameComonA3: 'תשי"ז - עבור המקוה במאנטרעאל',
+            chunk: 7,
+            index: 25
+          },
+          { nameComonA3: 'תש"כ', chunk: 7, index: 26 },
+          {
+            nameComonA3: 'תשכ"ה - התאחה"ר א ויקרא',
+            chunk: 7,
+            index: 27
+          },
+          { nameComonA3: 'תשכ"ז', chunk: 7, index: 28 }
+        ]
+      },
+      {
+        nameComonA2: 'צו',
+        chunk: 7,
+        index: 29,
+        nameComonA3: [ { nameComonA3: 'שושן פורים תשי"ד', chunk: 7, index: 29 } ]
+      },
+      {
+        nameComonA2: 'פרה',
+        chunk: 7,
+        index: 30,
+        nameComonA3: [ { nameComonA3: 'תשכ"ו', chunk: 7, index: 30 } ]
+      },
+      {
+        nameComonA2: 'שמיני',
+        chunk: 7,
+        index: 31,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 7, index: 31 },
+          { nameComonA3: 'תשט"ז', chunk: 7, index: 32 },
+          { nameComonA3: 'תשי"ח', chunk: 7, index: 33 },
+          { nameComonA3: 'תשכ"א', chunk: 7, index: 34 },
+          { nameComonA3: 'תשכ"ג', chunk: 7, index: 35 },
+          { nameComonA3: 'תשכ"ו', chunk: 7, index: 36 }
+        ]
+      },
+      {
+        nameComonA2: 'שבת הגדול',
+        chunk: 7,
+        index: 37,
+        nameComonA3: [
+          { nameComonA3: 'אחרי תשכ"ז', chunk: 7, index: 37 },
+          { nameComonA3: 'צו תשי"ג', chunk: 7, index: 38 },
+          { nameComonA3: 'צו תשכ"א', chunk: 7, index: 39 },
+          { nameComonA3: 'תשט"ז', chunk: 7, index: 40 },
+          { nameComonA3: 'תשי"ח', chunk: 7, index: 41 },
+          { nameComonA3: 'תש"כ', chunk: 8, index: 0 },
+          { nameComonA3: 'תשכ"ב', chunk: 8, index: 1 },
+          { nameComonA3: 'תשכ"ג', chunk: 8, index: 2 },
+          { nameComonA3: 'תשכ"ו', chunk: 8, index: 3 },
+          { nameComonA3: 'מצורע תשי"ד', chunk: 8, index: 4 },
+          { nameComonA3: 'מצורע תשי"ט', chunk: 8, index: 5 }
+        ]
+      },
+      {
+        nameComonA2: 'תזריע',
+        chunk: 8,
+        index: 6,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ט', chunk: 8, index: 6 },
+          { nameComonA3: 'תשכ"ב', chunk: 8, index: 7 }
+        ]
+      },
+      {
+        nameComonA2: 'מצורע',
+        chunk: 8,
+        index: 8,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ז', chunk: 8, index: 8 },
+          { nameComonA3: 'תשכ"ז', chunk: 8, index: 9 }
+        ]
+      },
+      {
+        nameComonA2: 'תזריע מצורע',
+        chunk: 8,
+        index: 10,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 8, index: 10 },
+          { nameComonA3: 'תשי"ח', chunk: 8, index: 11 },
+          { nameComonA3: 'תש"כ', chunk: 8, index: 12 },
+          { nameComonA3: 'תשכ"א', chunk: 8, index: 13 },
+          { nameComonA3: 'תשכ"ג', chunk: 8, index: 14 },
+          { nameComonA3: 'פתיחה קיץ תשכ"ג', chunk: 8, index: 15 },
+          { nameComonA3: 'תשכ"ו', chunk: 8, index: 16 },
+          { nameComonA3: 'פתיחה קיץ תשכ"ו', chunk: 8, index: 17 }
+        ]
+      },
+      {
+        nameComonA2: 'קדושים',
+        chunk: 8,
+        index: 18,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 8, index: 18 },
+          { nameComonA3: 'תשי"ט', chunk: 8, index: 19 },
+          { nameComonA3: 'תשכ"ב', chunk: 8, index: 20 },
+          { nameComonA3: 'תשכ"ה', chunk: 8, index: 21 },
+          { nameComonA3: 'תשכ"ז', chunk: 8, index: 22 }
+        ]
+      },
+      {
+        nameComonA2: 'אחרי מות קדושים',
+        chunk: 8,
+        index: 23,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 8, index: 23 },
+          { nameComonA3: 'תשט"ז', chunk: 8, index: 24 },
+          { nameComonA3: 'תשי"ט', chunk: 8, index: 25 },
+          { nameComonA3: 'תש"כ', chunk: 8, index: 26 },
+          { nameComonA3: 'תשכ"א', chunk: 8, index: 27 },
+          { nameComonA3: 'תשכ"ב', chunk: 8, index: 28 },
+          { nameComonA3: 'תשכ"ו', chunk: 8, index: 29 },
+          { nameComonA3: 'פתיחה קיץ תשל"ט', chunk: 8, index: 30 }
+        ]
+      },
+      {
+        nameComonA2: 'אמור',
+        chunk: 8,
+        index: 31,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 8, index: 31 },
+          { nameComonA3: 'תשי"ד', chunk: 8, index: 32 },
+          { nameComonA3: 'תשט"ז', chunk: 8, index: 33 },
+          { nameComonA3: 'תשי"ח', chunk: 8, index: 34 },
+          { nameComonA3: 'תשי"ט', chunk: 8, index: 35 },
+          { nameComonA3: 'תש"כ', chunk: 8, index: 36 },
+          { nameComonA3: 'תשכ"א', chunk: 8, index: 37 },
+          { nameComonA3: 'תשכ"ב', chunk: 8, index: 38 },
+          { nameComonA3: 'תשכ"ג', chunk: 8, index: 39 },
+          { nameComonA3: 'תשכ"ה', chunk: 8, index: 40 },
+          { nameComonA3: 'תשכ"ו', chunk: 8, index: 41 },
+          { nameComonA3: 'תשכ"ז', chunk: 8, index: 42 },
+          {
+            nameComonA3: 'תשכ"ה - דינער יטב לב א אמור',
+            chunk: 9,
+            index: 0
+          }
+        ]
+      },
+      {
+        nameComonA2: 'בהר',
+        chunk: 9,
+        index: 1,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 9, index: 1 },
+          { nameComonA3: 'תשי"ז', chunk: 9, index: 2 },
+          { nameComonA3: 'תשי"ט', chunk: 9, index: 3 },
+          {
+            nameComonA3: 'תשי"ט - דינער יטב לב ג בהר',
+            chunk: 9,
+            index: 4
+          },
+          { nameComonA3: 'תשכ"ב', chunk: 9, index: 5 },
+          { nameComonA3: 'תשכ"ה', chunk: 9, index: 6 },
+          { nameComonA3: 'פתיחה קיץ תשכ"ה', chunk: 9, index: 7 },
+          { nameComonA3: 'תשכ"ז', chunk: 9, index: 8 }
+        ]
+      },
+      {
+        nameComonA2: 'בחקותי',
+        chunk: 9,
+        index: 9,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 9, index: 9 },
+          {
+            nameComonA3: 'מוצש"ק תשט"ז - מ"מ שומרי החומות',
+            chunk: 9,
+            index: 10
+          },
+          { nameComonA3: 'ס"ג תשי"ז', chunk: 9, index: 11 },
+          { nameComonA3: 'תשי"ט', chunk: 9, index: 12 },
+          { nameComonA3: 'תשכ"ב', chunk: 9, index: 13 },
+          { nameComonA3: 'פתיחה קיץ תשכ"ד', chunk: 9, index: 14 },
+          { nameComonA3: 'תשכ"ז', chunk: 9, index: 15 },
+          { nameComonA3: 'פתיחה קיץ תשכ"ז', chunk: 9, index: 16 },
+          {
+            nameComonA3: 'תשכ"ז - דינער התאחה"ר א בחקותי',
+            chunk: 9,
+            index: 17
+          }
+        ]
+      },
+      {
+        nameComonA2: 'בהר בחקותי',
+        chunk: 9,
+        index: 18,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ז', chunk: 9, index: 18 },
+          { nameComonA3: 'תש"כ', chunk: 9, index: 19 },
+          { nameComonA3: 'תשכ"א', chunk: 9, index: 20 },
+          { nameComonA3: 'תשכ"ג', chunk: 9, index: 21 },
+          { nameComonA3: 'תשכ"ד', chunk: 9, index: 22 }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'ויקרא'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'במדבר',
+        chunk: 9,
+        index: 23,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 9, index: 23 },
+          { nameComonA3: 'תשי"ג', chunk: 9, index: 24 },
+          { nameComonA3: 'תשי"ד', chunk: 9, index: 25 },
+          { nameComonA3: 'תשי"ז', chunk: 9, index: 26 },
+          { nameComonA3: 'תשי"ט', chunk: 9, index: 27 },
+          { nameComonA3: 'תש"כ', chunk: 9, index: 28 },
+          { nameComonA3: 'תשכ"ב', chunk: 9, index: 29 },
+          { nameComonA3: 'תשכ"ג', chunk: 9, index: 30 },
+          { nameComonA3: 'תשכ"ז', chunk: 9, index: 31 },
+          {
+            nameComonA3: 'תשי"ט - חנוכת הבית קרוינהייטס א במדבר',
+            chunk: 9,
+            index: 32
+          },
+          {
+            nameComonA3: 'תשכ"ד - דינער יטב לב א במדבר',
+            chunk: 9,
+            index: 33
+          },
+          {
+            nameComonA3: 'תשכ"ו - דינער קרוינהייטס א במדבר',
+            chunk: 9,
+            index: 34
+          }
+        ]
+      },
+      {
+        nameComonA2: 'נשא',
+        chunk: 9,
+        index: 35,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 9, index: 35 },
+          { nameComonA3: 'תשט"ו ליל ש"ק', chunk: 9, index: 36 },
+          { nameComonA3: 'תשט"ו', chunk: 9, index: 37 },
+          {
+            nameComonA3: 'אסיפה התאחדות הרבנים ד נשא תשי"ח',
+            chunk: 9,
+            index: 38
+          },
+          { nameComonA3: 'תשכ"ד', chunk: 9, index: 39 }
+        ]
+      },
+      {
+        nameComonA2: 'בהעלותך',
+        chunk: 9,
+        index: 40,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 9, index: 40 },
+          { nameComonA3: 'תשי"ד', chunk: 9, index: 41 },
+          { nameComonA3: 'תשט"ו', chunk: 9, index: 42 },
+          { nameComonA3: 'תשי"ז', chunk: 9, index: 43 },
+          { nameComonA3: 'תשי"ח', chunk: 9, index: 44 },
+          { nameComonA3: 'תש"כ', chunk: 9, index: 45 },
+          {
+            nameComonA3: 'תש"כ - דינער יטב לב א בהעלותך',
+            chunk: 9,
+            index: 46
+          },
+          { nameComonA3: 'תשכ"ב', chunk: 9, index: 47 },
+          { nameComonA3: 'תשכ"ג', chunk: 9, index: 48 },
+          {
+            nameComonA3: 'תשכ"ה - חנוכת הבית תת ואשל ומסיבת פרידה א בהעלותך',
+            chunk: 10,
+            index: 0
+          },
+          {
+            nameComonA3: 'תשכ"ו - דינער יטב לב א בהעלותך',
+            chunk: 10,
+            index: 1
+          },
+          { nameComonA3: 'תשכ"ז', chunk: 10, index: 2 },
+          {
+            nameComonA3: 'תשכ"ז - דינער יטב לב א בהעלותך',
+            chunk: 10,
+            index: 3
+          }
+        ]
+      },
+      {
+        nameComonA2: 'שלח',
+        chunk: 10,
+        index: 4,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 10, index: 4 },
+          { nameComonA3: 'תשט"ו', chunk: 10, index: 5 },
+          { nameComonA3: 'ס"ג תשי"ז', chunk: 10, index: 6 },
+          { nameComonA3: 'ס"ג תשי"ח', chunk: 10, index: 7 },
+          { nameComonA3: 'תש"כ', chunk: 10, index: 8 },
+          { nameComonA3: 'תשכ"א', chunk: 10, index: 9 },
+          { nameComonA3: 'תשכ"ג', chunk: 10, index: 10 },
+          { nameComonA3: 'תשכ"ו', chunk: 10, index: 11 },
+          { nameComonA3: 'תשכ"ז', chunk: 10, index: 12 }
+        ]
+      },
+      {
+        nameComonA2: 'קרח',
+        chunk: 10,
+        index: 13,
+        nameComonA3: [
+          { nameComonA3: 'תשכ"ד', chunk: 10, index: 13 },
+          { nameComonA3: 'תשכ"ו', chunk: 10, index: 14 },
+          { nameComonA3: 'תשכ"ז', chunk: 10, index: 15 }
+        ]
+      },
+      {
+        nameComonA2: 'חקת',
+        chunk: 10,
+        index: 16,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 10, index: 16 },
+          { nameComonA3: 'ליל ש"ק תשי"ז', chunk: 10, index: 17 },
+          { nameComonA3: 'ס"ג תשי"ז', chunk: 10, index: 18 },
+          { nameComonA3: 'ליל ש"ק תשי"ח', chunk: 10, index: 19 },
+          { nameComonA3: 'תשי"ח', chunk: 10, index: 20 },
+          { nameComonA3: 'תש"כ', chunk: 10, index: 21 },
+          { nameComonA3: 'תשכ"ב', chunk: 10, index: 22 },
+          { nameComonA3: 'תשכ"א', chunk: 10, index: 23 },
+          { nameComonA3: 'תשכ"ג', chunk: 10, index: 24 },
+          { nameComonA3: 'תשכ"ו', chunk: 10, index: 25 },
+          { nameComonA3: 'תשכ"ז', chunk: 10, index: 26 }
+        ]
+      },
+      {
+        nameComonA2: 'בלק',
+        chunk: 10,
+        index: 27,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 10, index: 27 },
+          { nameComonA3: 'תשט"ו', chunk: 10, index: 28 },
+          { nameComonA3: 'תשט"ז', chunk: 10, index: 29 },
+          { nameComonA3: 'תשי"ח', chunk: 10, index: 30 },
+          { nameComonA3: 'תשכ"א', chunk: 10, index: 31 },
+          { nameComonA3: 'תשכ"ו', chunk: 10, index: 32 },
+          { nameComonA3: 'תשכ"ז', chunk: 10, index: 33 }
+        ]
+      },
+      {
+        nameComonA2: 'פינחס',
+        chunk: 10,
+        index: 34,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 10, index: 34 },
+          { nameComonA3: 'תשט"ו', chunk: 10, index: 35 },
+          { nameComonA3: 'תשט"ז', chunk: 10, index: 36 },
+          { nameComonA3: 'תשכ"ב', chunk: 10, index: 37 },
+          { nameComonA3: 'תשכ"ה', chunk: 10, index: 38 },
+          { nameComonA3: 'תשכ"ו', chunk: 10, index: 39 },
+          { nameComonA3: 'תשכ"ז', chunk: 11, index: 0 }
+        ]
+      },
+      {
+        nameComonA2: 'מטות',
+        chunk: 11,
+        index: 1,
+        nameComonA3: [ { nameComonA3: 'תשי"ז', chunk: 11, index: 1 } ]
+      },
+      {
+        nameComonA2: 'מסעי',
+        chunk: 11,
+        index: 2,
+        nameComonA3: [ { nameComonA3: 'תשי"ז', chunk: 11, index: 2 } ]
+      },
+      {
+        nameComonA2: 'מטות מסעי',
+        chunk: 11,
+        index: 3,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 11, index: 3 },
+          { nameComonA3: 'תשכ"א', chunk: 11, index: 4 },
+          { nameComonA3: 'תשכ"ב', chunk: 11, index: 5 },
+          { nameComonA3: 'תשכ"ו', chunk: 11, index: 6 },
+          { nameComonA3: 'תשכ"ז', chunk: 11, index: 7 },
+          { nameComonA3: 'תשכ"ז ב', chunk: 11, index: 8 }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'במדבר'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'דברים',
+        chunk: 11,
+        index: 9,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 11, index: 9 },
+          { nameComonA3: 'תשט"ז', chunk: 11, index: 10 },
+          { nameComonA3: 'תשי"ז', chunk: 11, index: 11 },
+          { nameComonA3: 'תשכ"ב', chunk: 11, index: 12 },
+          { nameComonA3: 'תשכ"ו', chunk: 11, index: 13 },
+          { nameComonA3: 'תשכ"ז', chunk: 11, index: 14 }
+        ]
+      },
+      {
+        nameComonA2: 'ואתחנן',
+        chunk: 11,
+        index: 15,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 11, index: 15 },
+          { nameComonA3: 'ואתחנן תשיז', chunk: 11, index: 16 },
+          { nameComonA3: 'ואתחנן תשכב', chunk: 11, index: 17 },
+          { nameComonA3: 'ואתחנן תשכו', chunk: 11, index: 18 },
+          { nameComonA3: 'ואתחנן תשכז', chunk: 11, index: 19 }
+        ]
+      },
+      {
+        nameComonA2: 'עקב',
+        chunk: 11,
+        index: 20,
+        nameComonA3: [ { nameComonA3: 'תשי"ח', chunk: 11, index: 20 } ]
+      },
+      {
+        nameComonA2: 'ראה',
+        chunk: 11,
+        index: 21,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 11, index: 21 },
+          { nameComonA3: 'תשט"ז', chunk: 11, index: 22 },
+          { nameComonA3: 'תשי"ז', chunk: 11, index: 23 },
+          { nameComonA3: 'תשי"ח', chunk: 11, index: 24 },
+          { nameComonA3: 'תשי"ט', chunk: 11, index: 25 },
+          { nameComonA3: 'תש"כ', chunk: 11, index: 26 },
+          { nameComonA3: 'תשכ"א', chunk: 11, index: 27 },
+          { nameComonA3: 'תשכ"ב', chunk: 11, index: 28 },
+          { nameComonA3: 'תשכ"ג', chunk: 11, index: 29 },
+          { nameComonA3: 'תשכ"ה', chunk: 11, index: 30 },
+          { nameComonA3: 'תשכ"ו', chunk: 11, index: 31 },
+          { nameComonA3: 'תשכ"ז', chunk: 11, index: 32 }
+        ]
+      },
+      {
+        nameComonA2: 'שופטים',
+        chunk: 11,
+        index: 33,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 11, index: 33 },
+          { nameComonA3: 'תשי"ד', chunk: 11, index: 34 },
+          { nameComonA3: 'תשט"ז', chunk: 11, index: 35 },
+          {
+            nameComonA3: 'תשט"ז - חנוכת הבית קעמפ שופטים',
+            chunk: 11,
+            index: 36
+          },
+          { nameComonA3: 'תשי"ח', chunk: 12, index: 0 },
+          { nameComonA3: 'תש"כ', chunk: 12, index: 1 },
+          { nameComonA3: 'תשכ"א', chunk: 12, index: 2 },
+          { nameComonA3: 'תשכ"ב', chunk: 12, index: 3 },
+          { nameComonA3: 'תשכ"ג', chunk: 12, index: 4 },
+          { nameComonA3: 'תשכ"ו', chunk: 12, index: 5 },
+          { nameComonA3: 'תשכ"ז', chunk: 12, index: 6 }
+        ]
+      },
+      {
+        nameComonA2: 'ו אלול',
+        chunk: 12,
+        index: 7,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 12, index: 7 },
+          { nameComonA3: 'תשי"ט', chunk: 12, index: 8 },
+          { nameComonA3: 'תשכ"ה', chunk: 12, index: 9 },
+          { nameComonA3: 'תשכ"ו', chunk: 12, index: 10 },
+          { nameComonA3: 'תשכ"ז', chunk: 12, index: 11 }
+        ]
+      },
+      {
+        nameComonA2: 'כי תצא',
+        chunk: 12,
+        index: 12,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 12, index: 12 },
+          { nameComonA3: 'תשי"ד', chunk: 12, index: 13 },
+          { nameComonA3: 'תשט"ו', chunk: 12, index: 14 },
+          { nameComonA3: 'תשי"ז', chunk: 12, index: 15 },
+          { nameComonA3: 'תשי"ח', chunk: 12, index: 16 },
+          {
+            nameComonA3: 'הספד על רבי יונתן שטייף תצא תשי"ח',
+            chunk: 12,
+            index: 17
+          },
+          { nameComonA3: 'תש"כ', chunk: 12, index: 18 },
+          { nameComonA3: 'תשכ"א', chunk: 12, index: 19 },
+          { nameComonA3: 'תשכ"ב', chunk: 12, index: 20 },
+          { nameComonA3: 'תשכ"ה', chunk: 12, index: 21 },
+          { nameComonA3: 'תשכ"ו', chunk: 12, index: 22 },
+          { nameComonA3: 'תשכ"ז', chunk: 12, index: 23 }
+        ]
+      },
+      {
+        nameComonA2: 'כי תבא',
+        chunk: 12,
+        index: 24,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ג', chunk: 12, index: 24 },
+          { nameComonA3: 'תשי"ד', chunk: 12, index: 25 },
+          { nameComonA3: 'תשי"ז', chunk: 12, index: 26 },
+          { nameComonA3: 'תשי"ח', chunk: 12, index: 27 },
+          { nameComonA3: 'תשי"ט', chunk: 12, index: 28 },
+          { nameComonA3: 'תש"כ', chunk: 12, index: 29 },
+          { nameComonA3: 'תשכ"א', chunk: 12, index: 30 },
+          { nameComonA3: 'תשכ"ב', chunk: 12, index: 31 },
+          {
+            nameComonA3: 'תשכ"ג - דינער יטב לב א תבא',
+            chunk: 12,
+            index: 32
+          },
+          { nameComonA3: 'תשכ"ד', chunk: 12, index: 33 },
+          { nameComonA3: 'תשכ"ה', chunk: 12, index: 34 },
+          { nameComonA3: 'תשכ"ו', chunk: 12, index: 35 },
+          { nameComonA3: 'תשכ"ז', chunk: 12, index: 36 }
+        ]
+      },
+      {
+        nameComonA2: 'נצבים',
+        chunk: 12,
+        index: 37,
+        nameComonA3: [
+          { nameComonA3: 'תשכ"א', chunk: 12, index: 37 },
+          { nameComonA3: 'תשכ"ג', chunk: 13, index: 0 },
+          { nameComonA3: 'תשכ"ד', chunk: 13, index: 1 },
+          {
+            nameComonA3: 'תשכ"ד - חנוכת הבית ב"פ א סליחות',
+            chunk: 13,
+            index: 2
+          },
+          { nameComonA3: 'תשכ"ז', chunk: 13, index: 3 },
+          {
+            nameComonA3: 'תשכ"ז - חנוכת הבית סאנדז א סליחות',
+            chunk: 13,
+            index: 4
+          }
+        ]
+      },
+      {
+        nameComonA2: 'נצבים וילך',
+        chunk: 13,
+        index: 5,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 13, index: 5 },
+          { nameComonA3: 'תשט"ז', chunk: 13, index: 6 },
+          { nameComonA3: 'תשי"ז', chunk: 13, index: 7 },
+          { nameComonA3: 'תשי"ט', chunk: 13, index: 8 },
+          { nameComonA3: 'תש"כ', chunk: 13, index: 9 },
+          { nameComonA3: 'תשכ"ב', chunk: 13, index: 10 },
+          { nameComonA3: 'תשכ"ו', chunk: 13, index: 11 }
+        ]
+      },
+      {
+        nameComonA2: 'האזינו',
+        chunk: 13,
+        index: 12,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 13, index: 12 },
+          { nameComonA3: 'תשכ"ב', chunk: 13, index: 13 },
+          { nameComonA3: 'תשכ"ו', chunk: 13, index: 14 }
+        ]
+      },
+      {
+        nameComonA2: 'שבת שובה',
+        chunk: 13,
+        index: 15,
+        nameComonA3: [
+          { nameComonA3: 'האזינו שובה תשט"ז', chunk: 13, index: 15 },
+          { nameComonA3: 'האזינו שובה תשי"ח', chunk: 13, index: 16 },
+          { nameComonA3: 'וילך שובה תשי"ט', chunk: 13, index: 17 },
+          { nameComonA3: 'האזינו שובה תש"כ', chunk: 13, index: 18 },
+          { nameComonA3: 'האזינו שובה תשכ"א', chunk: 13, index: 19 },
+          { nameComonA3: 'וילך שובה תשכ"ב', chunk: 13, index: 20 },
+          { nameComonA3: 'האזינו שובה תשכ"ג', chunk: 13, index: 21 },
+          { nameComonA3: 'האזינו שובה תשכ"ד', chunk: 13, index: 22 },
+          { nameComonA3: 'האזינו שובה תשכ"ח', chunk: 13, index: 23 }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'דברים'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'תשי"ג',
+        chunk: 13,
+        index: 24,
+        nameComonA3: [
+          { nameComonA3: 'מטות מסעי', chunk: 13, index: 24 },
+          { nameComonA3: 'שיחה וא"ו אלול', chunk: 13, index: 25 }
+        ]
+      },
+      {
+        nameComonA2: 'תשי"ד',
+        chunk: 13,
+        index: 26,
+        nameComonA3: [
+          { nameComonA3: 'בראשית', chunk: 13, index: 26 },
+          { nameComonA3: 'חול המועד סוכות', chunk: 13, index: 27 },
+          { nameComonA3: 'שיחה וא"ו אלול', chunk: 13, index: 28 }
+        ]
+      },
+      {
+        nameComonA2: 'תש"כ',
+        chunk: 13,
+        index: 29,
+        nameComonA3: [
+          {
+            nameComonA3: 'שיחה עם בלאך פרשת וישלח',
+            chunk: 13,
+            index: 29
+          }
+        ]
+      },
+      {
+        nameComonA2: 'תשכ"א',
+        chunk: 13,
+        index: 30,
+        nameComonA3: [
+          {
+            nameComonA3: 'שיחה אצל בר מצוה ה עקב',
+            chunk: 13,
+            index: 30
+          }
+        ]
+      },
+      {
+        nameComonA2: 'תשכ"ה',
+        chunk: 13,
+        index: 31,
+        nameComonA3: [ { nameComonA3: 'שיחה כ"ט שבט', chunk: 13, index: 31 } ]
+      },
+      {
+        nameComonA2: 'תשכ"ז',
+        chunk: 13,
+        index: 32,
+        nameComonA3: [
+          { nameComonA3: 'שיחות', chunk: 13, index: 32 },
+          {
+            nameComonA3: 'שיחה עם הרבי מפאלטיטשען - ג במדבר',
+            chunk: 13,
+            index: 33
+          },
+          {
+            nameComonA3: 'ניחום אבלים לאנצוט - א בהעלותך',
+            chunk: 13,
+            index: 34
+          }
+        ]
+      },
+      {
+        nameComonA2: 'תשכ"ח',
+        chunk: 13,
+        index: 35,
+        nameComonA3: [
+          {
+            nameComonA3: 'שיחה א עם תו"א פרשת לך',
+            chunk: 13,
+            index: 35
+          },
+          {
+            nameComonA3: 'שיחה ב עם תו"א פרשת וירא',
+            chunk: 13,
+            index: 36
+          },
+          {
+            nameComonA3: 'שיחה אצל שבע ברכות קיוויאשד',
+            chunk: 13,
+            index: 37
+          },
+          {
+            nameComonA3: 'שיחה עם רבי נתן יוסף מייזעלס',
+            chunk: 13,
+            index: 38
+          }
+        ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'שיחות'
+  },
+  {
+    nameComonA2: [
+      {
+        nameComonA2: 'יום כיפור',
+        chunk: 13,
+        index: 39,
+        nameComonA3: [
+          { nameComonA3: 'כל נדרי תשי"ז', chunk: 13, index: 39 },
+          { nameComonA3: 'כל נדרי תשי"ט', chunk: 13, index: 40 }
+        ]
+      },
+      {
+        nameComonA2: 'פתיחות לאברכים - חוה"מ סוכות',
+        chunk: 13,
+        index: 41,
+        nameComonA3: [
+          { nameComonA3: 'תשכ"ה', chunk: 13, index: 41 },
+          { nameComonA3: 'תשכ"ו', chunk: 13, index: 42 },
+          { nameComonA3: 'תשכ"ז', chunk: 13, index: 43 },
+          { nameComonA3: 'תשכ"ח', chunk: 13, index: 44 }
+        ]
+      },
+      {
+        nameComonA2: 'שבת חוה"מ סוכות',
+        chunk: 13,
+        index: 45,
+        nameComonA3: [
+          { nameComonA3: 'תשט"ו', chunk: 13, index: 45 },
+          { nameComonA3: 'תשי"ח', chunk: 13, index: 46 },
+          { nameComonA3: 'תשי"ט', chunk: 13, index: 47 }
+        ]
+      },
+      {
+        nameComonA2: 'הושענא רבה',
+        chunk: 13,
+        index: 48,
+        nameComonA3: [
+          { nameComonA3: 'תש"י', chunk: 13, index: 48 },
+          { nameComonA3: 'תשי"א', chunk: 13, index: 49 },
+          { nameComonA3: 'תשי"ג', chunk: 13, index: 50 },
+          { nameComonA3: 'תשי"ד', chunk: 13, index: 51 },
+          { nameComonA3: 'תשט"ו', chunk: 13, index: 52 },
+          { nameComonA3: 'תשט"ז', chunk: 13, index: 53 },
+          { nameComonA3: 'תשי"ז', chunk: 13, index: 54 },
+          { nameComonA3: 'תשי"ח', chunk: 13, index: 55 },
+          { nameComonA3: 'תשי"ט', chunk: 13, index: 56 },
+          { nameComonA3: 'תש"כ', chunk: 13, index: 57 },
+          { nameComonA3: 'תשכ"א', chunk: 13, index: 58 },
+          { nameComonA3: 'תשכ"ב', chunk: 13, index: 59 },
+          { nameComonA3: 'תשכ"ג', chunk: 13, index: 60 },
+          { nameComonA3: 'תשכ"ד', chunk: 13, index: 61 },
+          { nameComonA3: 'תשכ"ה', chunk: 13, index: 62 },
+          { nameComonA3: 'תשכ"ו', chunk: 14, index: 0 },
+          { nameComonA3: 'תשכ"ז', chunk: 14, index: 1 },
+          { nameComonA3: 'תשכ"ח', chunk: 14, index: 2 }
+        ]
+      },
+      {
+        nameComonA2: 'חנוכה',
+        chunk: 14,
+        index: 3,
+        nameComonA3: [
+          { nameComonA3: 'ליל א דחנוכה תשכ"ה', chunk: 14, index: 3 },
+          { nameComonA3: 'ליל א דחנוכה תשכ"ז', chunk: 14, index: 4 },
+          { nameComonA3: 'ליל א חנוכה תשכ"ח', chunk: 14, index: 5 },
+          { nameComonA3: 'ליל ב חנוכה תשי"ז', chunk: 14, index: 6 },
+          { nameComonA3: 'ליל ב דחנוכה תשי"ח', chunk: 14, index: 7 },
+          { nameComonA3: 'ליל ב דחנוכה תשכ"ה', chunk: 14, index: 8 },
+          { nameComonA3: 'ליל ב דחנוכה תשכ"ו', chunk: 14, index: 9 },
+          { nameComonA3: 'ליל ב דחנוכה תשכ"ז', chunk: 14, index: 10 },
+          { nameComonA3: 'ליל ב חנוכה תשכ"ח', chunk: 14, index: 11 },
+          { nameComonA3: 'ליל ג חנוכה תשי"ד', chunk: 14, index: 12 },
+          { nameComonA3: 'ליל ג דחנוכה תשי"ח', chunk: 14, index: 13 },
+          { nameComonA3: 'ליל ג דחנוכה תשכ"ה', chunk: 14, index: 14 },
+          { nameComonA3: 'ליל ג דחנוכה תשכ"ו', chunk: 14, index: 15 },
+          { nameComonA3: 'ליל ג חנוכה תשכ"ח', chunk: 14, index: 16 },
+          { nameComonA3: 'ליל ד דחנוכה תשי"ג', chunk: 14, index: 17 },
+          { nameComonA3: 'ליל ד חנוכה תש"כ', chunk: 14, index: 18 },
+          { nameComonA3: 'ליל ד דחנוכה תשכ"ה', chunk: 14, index: 19 },
+          { nameComonA3: 'ליל ד דחנוכה תשכ"ו', chunk: 14, index: 20 },
+          { nameComonA3: 'ליל ה דחנוכה תשט"ו', chunk: 14, index: 21 },
+          { nameComonA3: 'ליל ה חנוכה תשכ"ג', chunk: 14, index: 22 },
+          { nameComonA3: 'ליל ה דחנוכה תשכ"ה', chunk: 14, index: 23 },
+          { nameComonA3: 'ליל ה דחנוכה תשכ"ו', chunk: 14, index: 24 },
+          { nameComonA3: 'ליל ה דחנוכה תשכ"ז', chunk: 14, index: 25 },
+          { nameComonA3: 'ליל ו דחנוכה תשי"ד', chunk: 14, index: 26 },
+          { nameComonA3: 'ליל ו חנוכה תשט"ז', chunk: 14, index: 27 },
+          { nameComonA3: 'ליל ו דחנוכה תשכ"ד', chunk: 14, index: 28 },
+          { nameComonA3: 'ליל ו דחנוכה תשכ"ו', chunk: 14, index: 29 },
+          { nameComonA3: 'ליל ו דחנוכה תשכ"ז', chunk: 14, index: 30 },
+          { nameComonA3: 'ליל ו חנוכה תשכ"ח', chunk: 14, index: 31 },
+          { nameComonA3: 'ליל ז דחנוכה תשכ"ז', chunk: 14, index: 32 },
+          { nameComonA3: 'זאת חנוכה תשכ"ד', chunk: 14, index: 33 },
+          { nameComonA3: 'זאת חנוכה תשכ"ה', chunk: 14, index: 34 },
+          { nameComonA3: 'זאת חנוכה תשכ"ז', chunk: 14, index: 35 },
+          { nameComonA3: 'זאת חנוכה תשכ"ח', chunk: 14, index: 36 }
+        ]
+      },
+      {
+        nameComonA2: 'פורים',
+        chunk: 14,
+        index: 37,
+        nameComonA3: [
+          { nameComonA3: 'תשי"ד', chunk: 14, index: 37 },
+          { nameComonA3: 'תשי"ח', chunk: 14, index: 38 },
+          { nameComonA3: 'תשי"ט', chunk: 14, index: 39 },
+          { nameComonA3: 'תש"כ', chunk: 14, index: 40 },
+          { nameComonA3: 'תשכ"א', chunk: 14, index: 41 },
+          { nameComonA3: 'תשכ"ב', chunk: 14, index: 42 },
+          { nameComonA3: 'תשכ"ג', chunk: 14, index: 43 },
+          { nameComonA3: 'תשכ"ד', chunk: 14, index: 44 },
+          { nameComonA3: 'תשכ"ה', chunk: 14, index: 45 },
+          { nameComonA3: 'תשכ"ו', chunk: 14, index: 46 },
+          { nameComonA3: 'תשכ"ז', chunk: 14, index: 47 }
+        ]
+      },
+      {
+        nameComonA2: 'חוה"מ פסח',
+        chunk: 14,
+        index: 48,
+        nameComonA3: [
+          { nameComonA3: 'אסרו חג פסח תשי"ג', chunk: 14, index: 48 },
+          { nameComonA3: 'אחרון של פסח תשי"ח', chunk: 14, index: 49 },
+          { nameComonA3: 'אחרון של פסח תשכ"א', chunk: 14, index: 50 },
+          { nameComonA3: 'שבת חוה"מ פסח תשי"ג', chunk: 14, index: 51 },
+          { nameComonA3: 'שבת חוה"מ פסח תשט"ז', chunk: 14, index: 52 },
+          { nameComonA3: 'שבת חוה"מ פסח תש"כ', chunk: 14, index: 53 },
+          { nameComonA3: 'שבת חוה"מ פסח תשכ"ב', chunk: 14, index: 54 },
+          { nameComonA3: 'שבת חוה"מ פסח תשכ"ג', chunk: 14, index: 55 },
+          { nameComonA3: 'שבת חוה"מ פסח תשכ"ו', chunk: 14, index: 56 },
+          { nameComonA3: 'שבת חוה"מ פסח תשכ"ז', chunk: 14, index: 57 }
+        ]
+      },
+      {
+        nameComonA2: 'שבועות',
+        chunk: 14,
+        index: 58,
+        nameComonA3: [ { nameComonA3: 'תשכ"ב', chunk: 14, index: 58 } ]
+      }
+    ],
+    comonA1: '',
+    comonA2: '',
+    comonA3: '',
+    nameComonA1: 'מועדים'
+  }
+]
